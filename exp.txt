@@ -1,0 +1,8 @@
+1. Minimal Rust web server for your interpreter
+(Your interpreter runs in the cloud)
+
+2. CLI client that connects to your cloud interpreter
+(Users run mylang in terminal)
+
+3. Dockerfile for easy deployment
+(Optional but recommended)
